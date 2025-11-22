@@ -1,2 +1,7 @@
 # python_programs_j1
-1st python project...
+
+## Python files move from local to github
+1. variables, operaters, and data types files
+2. conditional statements files
+3. Iterations files
+
